@@ -113,56 +113,18 @@ def run_countdown(slot, seconds, frame_fn):
         time.sleep(max(0, start + (i + 1) - time.monotonic()))
 
 
-def button_css(bg, bg_hover):
-    """Button colours; text stays white in every state (normal/hover/focus/active)."""
-    return f"""
-    button {{
-        color: white !important;
-    }}
-    button {{
-        background-color: {bg} !important;
-        border: none !important;
-    }}
-    button:active {{
-        background-color: {bg_hover} !important;
-        border: none !important;
-        box-shadow: none !important;
-    }}
-    button:active span {{
-        color: white !important;
-    }}
-    """
-
-
-
 def blue_button(key, label):
     with stylable_container(
-        key, css_styles=button_css("#0349b3", "#0349b3")
+        key, css_styles="button {background-color: #0349b3; color: white;}"
     ):
         return st.button(label, type="tertiary", use_container_width=True, key=key + "_btn")
 
 
 def grey_button(key, label):
     with stylable_container(
-        key, css_styles=button_css("#86a3be", "#86a3be")
+        key, css_styles="button {background-color: #86a3be; color: white;}"
     ):
         return st.button(label, type="tertiary", use_container_width=True, key=key + "_btn")
-
-
-
-
-# def blue_button(key, label):
-#     with stylable_container(
-#         key, css_styles="button {background-color: #0349b3; color: white;}"
-#     ):
-#         return st.button(label, type="tertiary", use_container_width=True, key=key + "_btn")
-
-
-# def grey_button(key, label):
-#     with stylable_container(
-#         key, css_styles="button {background-color: #86a3be; color: white;}"
-#     ):
-#         return st.button(label, type="tertiary", use_container_width=True, key=key + "_btn")
 
 
 # --------------------------------------------------------------- sidebar
