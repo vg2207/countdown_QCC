@@ -116,18 +116,23 @@ def run_countdown(slot, seconds, frame_fn):
 def button_css(bg, bg_hover):
     """Button colours; text stays white in every state (normal/hover/focus/active)."""
     return f"""
-    button, button p, button span {{
+    button {{
         color: white !important;
     }}
     button {{
         background-color: {bg} !important;
         border: none !important;
     }}
-    button:active, {{
+    button:active {{
         background-color: {bg_hover} !important;
         border: none !important;
         box-shadow: none !important;
+    }}
+    button:active span {{
+        color: white !important;
+    }}
     """
+
 
 
 def blue_button(key, label):
