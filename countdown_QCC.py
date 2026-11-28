@@ -123,7 +123,7 @@ def button_css(bg, bg_hover):
         background-color: {bg} !important;
         border: none !important;
     }}
-    button:hover, button:focus, button:active, button:focus:not(:active) {{
+    button:active, {{
         background-color: {bg_hover} !important;
         border: none !important;
         box-shadow: none !important;
