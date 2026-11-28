@@ -10,6 +10,8 @@ from streamlit_extras.stylable_container import stylable_container
 from streamlit_option_menu import option_menu
 
 st.set_page_config(layout="wide")
+[theme]
+tertiaryColor = "white"
 
 FREQ = 150          # base frequency (Hz)
 DURATION = 0.9      # base beep length (seconds)
