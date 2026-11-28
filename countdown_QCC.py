@@ -127,11 +127,6 @@ def button_css(bg, bg_hover):
         background-color: {bg_hover} !important;
         border: none !important;
         box-shadow: none !important;
-    }}
-    button:hover p, button:focus p, button:active p,
-    button:hover span, button:focus span, button:active span {{
-        color: white !important;
-    }}
     """
 
 
